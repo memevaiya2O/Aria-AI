@@ -85,3 +85,11 @@ The repo includes a `vercel.json`. Connect the repository on Vercel, add your co
 
 - Session state is held in memory; restarting resets conversations.
 - Never commit real session cookies to source control.
+
+## Credits
+
+Developed by **Tribhuj Bhai**
+
+[t.me/TribhujBhai](https://t.me/TribhujBhai)
+
+©️ **TechMethod** — [t.me/TechMethod](https://t.me/TechMethod)
