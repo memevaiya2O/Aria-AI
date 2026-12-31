@@ -54,8 +54,8 @@ GEMINI_MODEL = "gemini-flash-lite"
 SESSION_ID_PATTERN = re.compile(r"^[A-Za-z0-9._:-]{1,128}$")
 
 # Paste your Google session cookie here before deploying.
-SECURE_1PSID = "<PASTE_YOUR_SECURE_1PSID_COOKIE_HERE>"
-SECURE_1PSIDTS = "<PASTE_YOUR_SECURE_1PSIDTS_COOKIE_HERE>"
+SECURE_1PSID = "g.a000Dwn6jHzeEhr_7hep8cZzh40EWZTufmfau9uCsQjjTNDt5ne4hwOZ7Wo5G6iKykswoDKuawACgYKAaMSARESFQHGX2MiALfF8g_Ideuk536JCvoz_BoVAUF8yKqRmXS_x_9HA4gehd0GqL6j0076").strip()"
+SECURE_1PSIDTS = ""
 
 client: Any | None = None
 _client_lock = asyncio.Lock()
